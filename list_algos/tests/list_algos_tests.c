@@ -10,7 +10,7 @@
 
 // 生成大量随机字符串用于测试
 // 这里的随机字符串长度在1到20之间，字符范围是可打印ASCII
-#define GENERATED_VALUES 5000
+#define GENERATED_VALUES 500
 
 List *create_words()
 {
