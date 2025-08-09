@@ -1,0 +1,11 @@
+DEBUG tests/list_algos_tests.c:244: ----- RUNNING: ./tests/list_algos_tests
+DEBUG tests/list_algos_tests.c:222: 
+----- test_bubble_sort
+DEBUG tests/list_algos_tests.c:228: 
+----- test_merge_sort
+[INFO] (tests/list_algos_tests.c:131 in test_merge_sort) Merge sort completed, checking if the result is sorted.
+DEBUG tests/list_algos_tests.c:234: 
+----- test_merge_sort_bottom_up
+[INFO] (tests/list_algos_tests.c:155 in test_merge_sort_bottom_up) Merge sort completed, checking if the result is sorted.
+DEBUG tests/list_algos_tests.c:239: 
+----- test_insert_sorted
